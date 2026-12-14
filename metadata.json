@@ -1,0 +1,8 @@
+{
+  "name": "EnUcuzuBul",
+  "description": "Farklı e-ticaret sitelerindeki fiyatları anlık karşılaştırın, kargo dahil en ucuz satıcıyı ve geçmiş fiyat grafiğini görün.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
